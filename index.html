@@ -251,6 +251,10 @@ section{position:relative}
   border-radius:14px;padding:13px 22px;position:relative;min-width:210px;transition:border-color .25s, transform .25s var(--ease);
 }
 .store:hover{border-color:var(--lime-2);transform:translateY(-2px)}
+a.store{color:var(--ink);text-decoration:none}
+.store-live{border-color:var(--lime-2)}
+.store[aria-disabled="true"]{opacity:.7}
+.store[aria-disabled="true"]:hover{border-color:var(--line-2);transform:none}
 .store svg{width:26px;height:26px;flex:none;fill:var(--ink)}
 .store .st-txt{text-align:left;line-height:1.15}
 .store .st-sm{font-size:10.5px;color:var(--muted);font-family:"Martian Mono",monospace;letter-spacing:.04em}
@@ -310,7 +314,7 @@ html.js .reveal.in{opacity:1;transform:none}
 <!-- NAV -->
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top"><span class="mark">E</span>ARISE</a>
+    <a class="brand" href="#top"><span class="mark">A</span>ARISE</a>
     <nav class="nav-links">
       <a href="#train">Train</a>
       <a href="#nutrition">Nutrition</a>
@@ -579,22 +583,22 @@ html.js .reveal.in{opacity:1;transform:none}
 <!-- DOWNLOAD -->
 <section class="download" id="get">
   <div class="wrap">
-    <span class="eyebrow">Launching soon</span>
-    <h2 style="margin-top:16px">Arise is almost here.</h2>
-    <p>The app is in final testing for Android and iOS. Coming soon to both stores.</p>
+    <span class="eyebrow">Out now on Android</span>
+    <h2 style="margin-top:16px">Arise is here.</h2>
+    <p>Download Arise free on Google Play. The iOS version is in final testing and coming soon to the App Store.</p>
     <div class="stores">
+      <a class="store store-live" href="https://play.google.com/store/apps/details?id=arise.heion.co" target="_blank" rel="noopener" aria-label="Download Arise on Google Play">
+        <span class="soon">Download</span>
+        <svg viewBox="0 0 512 512"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
+        <span class="st-txt"><span class="st-sm">Get it on</span><span class="st-lg">Google Play</span></span>
+      </a>
       <span class="store" role="link" aria-disabled="true">
         <span class="soon">Coming soon</span>
         <svg viewBox="0 0 384 512"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
         <span class="st-txt"><span class="st-sm">Download on the</span><span class="st-lg">App Store</span></span>
       </span>
-      <span class="store" role="link" aria-disabled="true">
-        <span class="soon">Coming soon</span>
-        <svg viewBox="0 0 512 512"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
-        <span class="st-txt"><span class="st-sm">Get it on</span><span class="st-lg">Google Play</span></span>
-      </span>
     </div>
-    <p class="notify">Want to know the moment it drops? Email <a href="mailto:arisefitnessandnutritionapp@gmail.com?subject=Notify%20me%20when%20Arise%20launches">arisefitnessandnutritionapp@gmail.com</a> and we'll tell you.</p>
+    <p class="notify">On iPhone? Email <a href="mailto:arisefitnessandnutritionapp@gmail.com?subject=Notify%20me%20when%20Arise%20launches%20on%20iOS">arisefitnessandnutritionapp@gmail.com</a> and we'll tell you the moment it hits the App Store.</p>
   </div>
 </section>
 
@@ -608,7 +612,7 @@ html.js .reveal.in{opacity:1;transform:none}
       <details class="faq-item" open><summary class="faq-q">Is Arise free?<span class="pm"></span></summary><div class="faq-a">Yes. The core app, including workout tracking, the exercise library, analytics, and nutrition planning, is free to use.</div></details>
       <details class="faq-item"><summary class="faq-q">Do I need an account?<span class="pm"></span></summary><div class="faq-a">No. You can install Arise and track everything without ever signing in. An email sign-in is only needed for the optional Jam feature, where you train live with friends.</div></details>
       <details class="faq-item"><summary class="faq-q">Does my data sync to the cloud?<span class="pm"></span></summary><div class="faq-a">No. Your workouts, body data, photos, and diet are stored locally on your phone and are not uploaded to any server. You can export a backup file yourself at any time, and you decide where it goes.</div></details>
-      <details class="faq-item"><summary class="faq-q">Which devices does it run on?<span class="pm"></span></summary><div class="faq-a">Arise runs on Android and iOS, from the same app. Both versions are in final testing ahead of the App Store and Google Play release.</div></details>
+      <details class="faq-item"><summary class="faq-q">Which devices does it run on?<span class="pm"></span></summary><div class="faq-a">Arise runs on Android and iOS, from the same app. The Android version is available now on <a href="https://play.google.com/store/apps/details?id=arise.heion.co" target="_blank" rel="noopener">Google Play</a>; the iOS version is in final testing and coming soon to the App Store.</div></details>
       <details class="faq-item"><summary class="faq-q">Does it work with my smartwatch?<span class="pm"></span></summary><div class="faq-a">Yes. On Android it reads your watch data through Health Connect, and on iOS through Apple Health. Steps, heart rate, resting heart rate, sleep, and calories are pulled from the watch and shown in the Health tab. Arise only reads this data, it never changes it.</div></details>
       <details class="faq-item"><summary class="faq-q">What is Jam?<span class="pm"></span></summary><div class="faq-a">Jam lets you and your friends work out together live. Share a code, and everyone sees each other's sets, personal records, and a live leaderboard in real time. It is completely optional and off unless you start or join a Jam.</div></details>
     </div>
@@ -622,7 +626,7 @@ html.js .reveal.in{opacity:1;transform:none}
   <div class="wrap">
     <div class="foot-in">
       <div class="foot-brand">
-        <a class="brand" href="#top"><span class="mark">E</span>ARISE</a>
+        <a class="brand" href="#top"><span class="mark">A</span>ARISE</a>
         <p>An offline-first workout and nutrition tracker for people who take training seriously. Your data, your device.</p>
       </div>
       <div class="foot-cols">
